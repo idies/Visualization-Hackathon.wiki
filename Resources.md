@@ -12,7 +12,7 @@ JavaScript library for creating 3D plots (not stereoscopic) https://plot.ly/java
 
 ### Techniques
 
-Stereographics, 3D projection: http://paulbourke.net/stereographics/
+General Stereographics, 3D projection: http://paulbourke.net/stereographics/
 
 Stereoscopic 3D Panoramic Images: http://paulbourke.net/stereographics/stereopanoramic/
 
