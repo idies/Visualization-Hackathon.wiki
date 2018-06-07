@@ -6,6 +6,11 @@ plotly.js
 https://plot.ly/javascript/#3d-charts
 
 ## Stereoscopic Visualization
+### Techniques
+Stereographics, 3D projection: http://paulbourke.net/stereographics/
+Stereoscopic 3D Panoramic Images: http://paulbourke.net/stereographics/stereopanoramic/
+Synthetic stereoscopic panoramic images : http://paulbourke.net/papers/vsmm2006/
+
 ### Anaglyph (red-blue)
 ### Shutter-style (e.g. 3D TV)
 
