@@ -10,7 +10,7 @@ https://plot.ly/javascript/#3d-charts
 Stereographics, 3D projection: http://paulbourke.net/stereographics/
 Stereoscopic 3D Panoramic Images: http://paulbourke.net/stereographics/stereopanoramic/
 Synthetic stereoscopic panoramic images : http://paulbourke.net/papers/vsmm2006/
-
+Numerical Details on Roundshot and matching CG Stereoscopic Panoramic Creation :http://paulbourke.net/ /stereopanoramic/procedure/
 ### Anaglyph (red-blue)
 ### Shutter-style (e.g. 3D TV)
 
