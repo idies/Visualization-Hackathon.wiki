@@ -1,7 +1,7 @@
-## 3D Stereoscopy
+## Stereoscopic Visualization
 
 
-## VR
+## VR/Immersive Visualization
 ### EXPLORING VIRTUAL REALITY DATA VISUALIZATION WITH GEAR VR
 https://www.civisanalytics.com/blog/exploring-virtual-reality-data-visualization-with-gear-vr/
 
